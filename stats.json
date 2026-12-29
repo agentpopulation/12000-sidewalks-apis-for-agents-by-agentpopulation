@@ -1,0 +1,48 @@
+{
+ "repo": "12000-sidewalks-apis-for-agents-by-agentpopulation",
+ "title": "Sidewalks and footpaths API endpoints",
+ "kind": "topic",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 12903,
+ "unique_urls": 12903,
+ "services": 2655,
+ "formats": {
+  "json": 12587,
+  "xml": 128,
+  "geojson": 109,
+  "csv": 79
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 5912,
+  "Government & Open Data": 4474,
+  "Transport & Mobility": 1477,
+  "Hydrology & Oceans": 249,
+  "Environment": 249,
+  "Weather & Climate": 169,
+  "Energy": 146,
+  "Hazards": 84,
+  "Health": 61,
+  "Statistics & Economy": 28,
+  "Aviation": 27,
+  "Maritime": 16,
+  "Finance": 6,
+  "Science": 5
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows whose title contains one of these words: `sidewalk, sidewalks, footpath, pedestrian, crosswalk`; rows of organisations tagged `coursework-org` and rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Sidewalks_and_footpaths_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 12903
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
